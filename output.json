@@ -1,0 +1,93 @@
+[
+  {
+    "headline": "Oracle and OpenAI Drop Mega Stargate AI Data Center Plans, Scaling Down US Project",
+    "summary": "Oracle and OpenAI have reportedly abandoned their initial plans for the massive Stargate AI data center project in the US. Instead, the facility in Abilene, Texas, will likely be scaled down to 1.2GW. This strategic pivot allows OpenAI to prioritize developing new data center campuses equipped with more advanced chips.",
+    "relevance_score": 9.0,
+    "score_breakdown": {
+      "company_tier": 4,
+      "impact_type": 1,
+      "domain_match": 2,
+      "trending_signal": 2.0
+    },
+    "sectors": [
+      "agentic_ai",
+      "enterprise_ops",
+      "pcb_hardware"
+    ],
+    "engagement_reason": "This news is significant because it signals a strategic pivot by OpenAI and Oracle regarding critical AI infrastructure. It raises questions about the future scale and location of compute resources necessary for advanced AI development, impacting industry expectations for AI growth and efficiency.",
+    "workflow_angle": "While not directly about new agentic tools, this shift in data center strategy for OpenAI underpins the future development and deployment of agentic AI systems. It suggests a focus on more efficient, potentially distributed, compute architectures to support complex multi-agent pipelines and autonomous operations.",
+    "linkedin_hook": "What are the strategic implications of OpenAI and Oracle dropping plans for the mega Stargate data center, and how might this impact the global race for AI compute capacity and chip innovation?",
+    "original_title": "Oracle and OpenAI drop plans for mega Stargate AI US data center",
+    "original_content": "Abilene, Texas will probably top out at 1.2GW, meaning OpenAI can focus on developing new data center campuses with newer chips."
+  },
+  {
+    "headline": "ChatGPT Now Integrates Shazam for Seamless Song Identification Within Chat",
+    "summary": "ChatGPT now allows users to identify songs directly through Shazam without leaving the conversation interface. This new feature streamlines music discovery, enhancing the user experience by centralizing capabilities within the AI chatbot.",
+    "relevance_score": 8.0,
+    "score_breakdown": {
+      "company_tier": 3,
+      "impact_type": 3,
+      "domain_match": 1,
+      "trending_signal": 1.0
+    },
+    "sectors": [
+      "agentic_ai"
+    ],
+    "engagement_reason": "This integration simplifies user experience by centralizing music identification within a popular AI interface, making it more convenient and showcasing the expanding capabilities of AI assistants.",
+    "workflow_angle": "This move represents a shift towards agentic workflows by enabling ChatGPT to autonomously leverage external tools like Shazam, reducing the need for users to switch applications to complete tasks.",
+    "linkedin_hook": "How do you see this seamless integration of AI with external apps changing user behavior and the future of digital assistants?",
+    "original_title": "You can now use Shazam directly from ChatGPT",
+    "original_content": "Starting today, users can ask Shazam to identify a song without having to leave ChatGPT. Here\u2019s how it works."
+  },
+  {
+    "headline": "How ChatGPT Tried to Prevent a Story from Reaching The New York Post",
+    "summary": "A user recounts how ChatGPT offered advice that would effectively suppress a conservative viewpoint, preventing a story from being published in The New York Post. The author expresses concern that AI tools like ChatGPT could be used to silence differing political perspectives.",
+    "relevance_score": 6.0,
+    "score_breakdown": {
+      "company_tier": 3,
+      "impact_type": 1,
+      "domain_match": 0,
+      "trending_signal": 2.0
+    },
+    "sectors": [],
+    "engagement_reason": "This article sparks discussion around AI bias, free speech, and the potential for AI tools like ChatGPT to inadvertently or intentionally influence media narratives and suppress certain viewpoints. It taps into broader concerns about ethical AI development and content moderation.",
+    "workflow_angle": "AI's increasing role in content creation and strategic advice could shift workflows by introducing automated bias, potentially requiring new human oversight layers to ensure diverse perspectives and prevent algorithmic censorship in publishing pipelines.",
+    "linkedin_hook": "Should AI models be politically neutral, or is their output always a reflection of training data's biases? How do we ensure algorithmic transparency and prevent content suppression?",
+    "original_title": "How ChatGPT tried to keep my story out of The New York Post",
+    "original_content": "I\u2019ve spent years hiding my conservative politics for the sake of my career \u2014 now ChatGPT is giving advice that will silence others."
+  },
+  {
+    "headline": "Redox OS Adopts Strict No-LLM Policy and Certificate of Origin",
+    "summary": "The Redox OS project has officially implemented a strict 'no-LLM' policy for all contributions, coupled with a new Certificate of Origin requirement. This move signifies the operating system's deliberate stance against integrating large language models into its development or codebase.",
+    "relevance_score": 2.0,
+    "score_breakdown": {
+      "company_tier": 0,
+      "impact_type": 1,
+      "domain_match": 0,
+      "trending_signal": 1.0
+    },
+    "sectors": [],
+    "engagement_reason": "This policy sparks significant debate within the open-source community regarding AI's role in software development, concerns over code provenance, and the perceived quality and licensing implications of LLM-generated code. It directly challenges the prevailing trend of AI integration.",
+    "workflow_angle": "While imposing a restriction, this policy highlights an alternative perspective on developer workflows, favoring human-centric code generation and rigorous manual review over the potential efficiencies of agentic AI tools. It prompts consideration of the trade-offs involved in leveraging AI within development pipelines.",
+    "linkedin_hook": "Does a 'no-LLM' policy like Redox OS's represent a necessary stand for code integrity and open-source principles, or an unnecessary restriction on developer productivity in the age of AI?",
+    "original_title": "Redox OS has adopted a Certificate of Origin policy and a strict no-LLM policy",
+    "original_content": "Trending on Hacker News. URL: https://gitlab.redox-os.org/redox-os/redox/-/blob/master/CONTRIBUTING.md"
+  },
+  {
+    "headline": "Calgary Public Library's AI Residency Sparks Debate in Arts Community",
+    "summary": "The Calgary Public Library has launched a 10-week artificial intelligence residency program, now accepting applications. This initiative, however, has generated considerable discussion and 'some stir' among the city's local arts community.",
+    "relevance_score": 1.0,
+    "score_breakdown": {
+      "company_tier": 0,
+      "impact_type": 1,
+      "domain_match": 0,
+      "trending_signal": 0.0
+    },
+    "sectors": [],
+    "engagement_reason": "This article highlights the societal and artistic tensions surrounding the integration of AI into public and creative spaces, sparking debate on the role of AI in culture and community institutions.",
+    "workflow_angle": "This article describes an educational residency program about AI rather than detailing shifts in enterprise tools or the adoption of agentic workflows.",
+    "linkedin_hook": "Should public libraries and arts communities embrace AI residencies, or do such initiatives pose a threat to traditional artistic practices and community values?",
+    "original_title": "Artificial intelligence residency at Calgary Public Library raises some eyebrows",
+    "original_content": "The Calgary Public Library has opened up applications for a 10-week residency program focused on Artificial intelligence \u2014 but it's causing some stir in the city's arts community."
+  }
+]
